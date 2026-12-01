@@ -1,0 +1,110 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -54.09889116883278,
+          -31.34339226684468
+        ]
+      },
+      "properties": {
+        "name": "Ponto 1 - Asfalto deteriorado",
+        "description": "Problema: Asfalto deteriorado\nEndereço: Rua Prof. José Fróis, 45 - Castro Alves, Bagé/RS\nData: 01/12/2026 15:19:09\nPrecisão GPS: 6.23 m\n{{https://raw.githubusercontent.com/joaopereirabg023-arch/trabalhocomputa-oapplicada7/main/fase1/pt_ponto1.jpg|600}}",
+        "foto": "pt_ponto1.jpg",
+        "latitude": -31.34339226684468,
+        "longitude": -54.09889116883278,
+        "bairro_registrado": "Castro Alves",
+        "data": "2026-12-01",
+        "hora": "15:19:09",
+        "precisao_m": 6.23
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -54.09900650382042,
+          -31.342623706612446
+        ]
+      },
+      "properties": {
+        "name": "Ponto 2 - Buraco no asfalto",
+        "description": "Problema: Buraco no asfalto\nEndereço: Rua Amélia Rezende, 39-169 - Castro Alves, Bagé/RS\nData: 01/12/2026 15:20:30\nPrecisão GPS: 5.22 m\n{{https://raw.githubusercontent.com/joaopereirabg023-arch/trabalhocomputa-oapplicada7/main/fase1/pt_ponto2.jpg|600}}",
+        "foto": "pt_ponto2.jpg",
+        "latitude": -31.342623706612446,
+        "longitude": -54.09900650382042,
+        "bairro_registrado": "Castro Alves",
+        "data": "2026-12-01",
+        "hora": "15:20:30",
+        "precisao_m": 5.22
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -54.09808114171028,
+          -31.347734915066262
+        ]
+      },
+      "properties": {
+        "name": "Ponto 3 - Buracos com acúmulo de água",
+        "description": "Problema: Buracos com acúmulo de água\nEndereço: Av. Emílio Guilain, 639 - Estrela D’Alva, Bagé/RS\nData: 01/12/2026 15:45:22\nPrecisão GPS: 6.76 m\n{{https://raw.githubusercontent.com/joaopereirabg023-arch/trabalhocomputa-oapplicada7/main/fase1/pt_ponto3.jpg|600}}",
+        "foto": "pt_ponto3.jpg",
+        "latitude": -31.347734915066262,
+        "longitude": -54.09808114171028,
+        "bairro_registrado": "Estrela D’Alva",
+        "data": "2026-12-01",
+        "hora": "15:45:22",
+        "precisao_m": 6.76
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -54.09785147756338,
+          -31.348231703991964
+        ]
+      },
+      "properties": {
+        "name": "Ponto 4 - Buracos no asfalto",
+        "description": "Problema: Buracos no asfalto\nEndereço: Rua Angélica Jardim, 686 - Castro Alves, Bagé/RS\nData: 01/12/2026 15:28:44\nPrecisão GPS: 4.89 m\n{{https://raw.githubusercontent.com/joaopereirabg023-arch/trabalhocomputa-oapplicada7/main/fase1/pt_ponto4.jpg|600}}",
+        "foto": "pt_ponto4.jpg",
+        "latitude": -31.348231703991964,
+        "longitude": -54.09785147756338,
+        "bairro_registrado": "Castro Alves",
+        "data": "2026-12-01",
+        "hora": "15:28:44",
+        "precisao_m": 4.89
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -54.101951234042645,
+          -31.347326601281516
+        ]
+      },
+      "properties": {
+        "name": "Ponto 5 - Buracos e rachaduras no asfalto",
+        "description": "Problema: Buracos e rachaduras no asfalto\nEndereço: Rua Angélica Jardim, 200 - Castro Alves, Bagé/RS\nData: 01/12/2026 15:37:48\nPrecisão GPS: 5.23 m\n{{https://raw.githubusercontent.com/joaopereirabg023-arch/trabalhocomputa-oapplicada7/main/fase1/pt_ponto5.jpg|600}}",
+        "foto": "pt_ponto5.jpg",
+        "latitude": -31.347326601281516,
+        "longitude": -54.101951234042645,
+        "bairro_registrado": "Castro Alves",
+        "data": "2026-12-01",
+        "hora": "15:37:48",
+        "precisao_m": 5.23
+      }
+    }
+  ]
+}
